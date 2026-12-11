@@ -21,4 +21,4 @@ This repository contains the source code for the Constructuro site. If you are a
 
 1. Clone the repository:
    ```bash
-   git clone <https://1st-project-nika.netlify.app>
+   git clone https://github.com/nikatkebuchava/My-First-Project.git

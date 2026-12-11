@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frequently Asked Questions | Constructuro</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+  <div class="demo-modal" id="demo-modal" role="dialog" aria-modal="true" aria-labelledby="demo-modal-title">
+    <a class="demo-modal__backdrop" href="#" aria-label="Close demo popup"></a>
+    <div class="demo-modal__panel">
+      <a class="demo-modal__close" href="#" aria-label="Close">&times;</a>
+      <i class="fa-solid fa-circle-info demo-modal__icon" aria-hidden="true"></i>
+      <p class="eyebrow">Constructuro Demo</p>
+      <h2 id="demo-modal-title">ეს ფუნქცია დემო რეჟიმშია</h2>
+      <p>ამ მოქმედებას უკავშირდება demo გვერდი; live backend და მონაცემთა შენახვა არ არის ჩართული.</p>
+      <a class="btn demo-modal__ok" href="#">გასაგებია</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Constructuro</a>
+      <input type="checkbox" id="nav-toggle" aria-controls="main-menu">
+      <label class="burger" for="nav-toggle">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        <span class="sr-only">Menu</span>
+      </label>
+      <ul class="menu" id="main-menu">
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+        <li>
+          <a href="about.html">About Us</a>
+        </li>
+        <li class="has-sub">
+          <a href="services.html">Services
+            <i class="fa-solid fa-chevron-down"></i></a>
+          <ul class="sub">
+            <li>
+              <a href="service-residential.html">Residential Construction</a>
+            </li>
+            <li>
+              <a href="service-commercial.html">Commercial Construction</a>
+            </li>
+            <li>
+              <a href="service-industrial.html">Industrial Construction</a>
+            </li>
+            <li>
+              <a href="service-renovation.html">Renovation &amp; Remodeling</a>
+            </li>
+            <li>
+              <a href="service-infrastructure.html">Infrastructure Development</a>
+            </li>
+            <li>
+              <a href="service-management.html">Project Management</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="projects.html">Projects</a>
+        </li>
+        <li>
+          <a class="active" href="faq.html">FAQ</a>
+        </li>
+        <li>
+          <a href="blog.html">Blog</a>
+        </li>
+        <li>
+          <a class="btn" href="contact.html">Contact</a>
+        </li>
+        <li>
+          <details class="signin-card"><summary class="btn account-button">Sign In</summary><div class="signin-panel"><h2>Sign In</h2>          <form class="signin-form grid" action="#demo-modal" method="get"><label>Email address<input type="email" name="email" autocomplete="email" required></label><label>Password<input type="password" name="password" autocomplete="current-password" minlength="6" required></label><button class="btn" type="submit">Sign In</button><p class="signin-note">Demo form: credentials are not securely verified or stored.</p></form></div></details>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>
+          Frequently Asked Questions
+        </h1>
+        <ul class="crumbs">
+          <li>
+            <a href="index.html">Home</a>
+          </li>
+          <li>
+            Frequently Asked Questions
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="container ">
+        <div class="center">
+          <p class="eyebrow">
+            FAQ
+          </p>
+          <h2>
+            Answers to Common Questions
+          </h2>
+        </div>
+        <div class="layout grid">
+          <div class="main" style="margin-top:2.2rem">
+            <div class="faq">
+              <details open>
+                <summary>How long does a typical project take?</summary>
+                <p>
+                  Homes usually take 8–14 months and commercial projects 12–30 months. You receive a detailed schedule
+                  before we start.
+                </p>
+              </details>
+              <details>
+                <summary>Do you provide free estimates?</summary>
+                <p>
+                  Yes. Send us your plans through the quote form and we reply within two business days.
+                </p>
+              </details>
+              <details>
+                <summary>Are you licensed and insured?</summary>
+                <p>
+                  Constructuro is fully licensed, bonded and insured for residential, commercial and industrial work.
+                </p>
+              </details>
+              <details>
+                <summary>Can you work with my own architect?</summary>
+                <p>
+                  Absolutely. We collaborate with your architect or provide in-house design services.
+                </p>
+              </details>
+              <details>
+                <summary>How do you keep projects on budget?</summary>
+                <p>
+                  Fixed-scope contracts, weekly cost reports and written approval of every change order.
+                </p>
+              </details>
+              <details>
+                <summary>Do you offer a warranty?</summary>
+                <p>
+                  All structural work carries a 10-year warranty and finishing work a 2-year warranty.
+                </p>
+              </details>
+            </div>
+          </div>
+          <aside class="aside grid">
+            <div class="box">
+              <h3>
+                Still have questions?
+              </h3>
+              <p>
+                Send us a message and we will reply within one business day.
+              </p>
+              <form class="form grid" action="#demo-modal" method="get">
+                <div>
+                  <label for="f-name">
+                    Your name *
+                  </label>
+                  <input id="f-name" name="f-name" type="text" required minlength="2">
+                </div>
+                <div class="full">
+                  <label for="f-email">
+                    Email *
+                  </label>
+                  <input id="f-email" name="f-email" type="email" required>
+                </div>
+                <div class="full">
+                  <label for="f-q">
+                    Question *
+                  </label>
+                  <textarea id="f-q" name="f-q" required minlength="10"></textarea>
+                </div>
+                <button class="btn full" type="submit">Send Question</button>
+              </form>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <section class="section bg-cream">
+      <div class="container ">
+        <div class="center">
+          <p class="eyebrow">
+            Need More Help?
+          </p>
+          <h2>
+            Talk to a Specialist
+          </h2>
+        </div>
+        <div class="grid grid--4">
+          <div class="feature">
+            <i class="fa-solid fa-location-dot"></i>
+            <h3>
+              Visit Us
+            </h3>
+            <p>
+              თბილისი, ალ. ყაზბეგის გამზ. #34/34ბ
+            </p>
+          </div>
+          <div class="feature">
+            <i class="fa-solid fa-phone"></i>
+            <h3>
+              Call Us
+            </h3>
+            <p>
+              +995 597772919
+            </p>
+          </div>
+          <div class="feature">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>
+              Email Us
+            </h3>
+            <p>
+              info@constructuro.com
+            </p>
+          </div>
+          <div class="feature">
+            <i class="fa-solid fa-clock"></i>
+            <h3>
+              Working Hours
+            </h3>
+            <p>
+              Mon–Fri, 9:00–18:00
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="cta">
+      <div class="container">
+        <h2>
+          Ready to Build Something Great?
+        </h2>
+        <a class="btn" href="quote.html">Get a Free Quote</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-grid grid">
+      <div>
+        <a class="logo" href="index.html">Constructuro</a>
+        <p>
+          Innovative, durable, and sustainable structures tailored to your needs.
+        </p>
+      </div>
+      <div>
+        <h4>
+          Company
+        </h4>
+        <ul>
+          <li>
+            <a href="about.html">About Us</a>
+          </li>
+          <li>
+            <a href="projects.html">Projects</a>
+          </li>
+          <li>
+            <a href="faq.html">FAQ</a>
+          </li>
+          <li>
+            <a href="blog.html">Blog</a>
+          </li>
+          <li>
+            <a href="quote.html">Get a Quote</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h4>
+          Contact
+        </h4>
+        <ul>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>თბილისი, ალ. ყაზბეგის გამზ. #34/34ბ
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+995597772919">+995 597772919</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:info@constructuro.com">info@constructuro.com</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h4>
+          Newsletter
+        </h4>
+        <form class="news" action="#demo-modal" method="get">
+          <input type="email" name="email" placeholder="Your email" aria-label="Email address" required>
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="copy">
+      © 2026 Constructuro. All rights reserved. Photos from
+      <a href="https://unsplash.com">Unsplash</a>.
+    </p>
+  </footer>
+</body>
+
+</html>

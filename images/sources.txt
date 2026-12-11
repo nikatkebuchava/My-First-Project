@@ -1,0 +1,31 @@
+Photos are loaded from Unsplash (free licence). Save any of them into this folder if you need them offline.
+
+hero-bg: https://images.unsplash.com/photo-1527335988388-b40ee248d80c?auto=format&fit=crop&w=1800&q=65
+hero-worker: https://images.unsplash.com/photo-1622612023350-b15f063eabe6?auto=format&fit=crop&w=700&q=70&h=822&crop=faces
+about-1: https://images.unsplash.com/photo-1772442198624-4fc4d7281e89?auto=format&fit=crop&w=600&q=70&h=704
+about-2: https://images.unsplash.com/photo-1694521787162-5373b598945c?auto=format&fit=crop&w=600&q=70&h=340
+service-1: https://images.unsplash.com/photo-1774867633782-03465eea0760?auto=format&fit=crop&w=800&q=70
+service-2: https://images.unsplash.com/photo-1621511075938-f03482369feb?auto=format&fit=crop&w=800&q=70
+service-3: https://images.unsplash.com/photo-1786744026397-32dade526eaa?auto=format&fit=crop&w=800&q=70
+service-4: https://images.unsplash.com/photo-1772442198620-3674b427e59e?auto=format&fit=crop&w=800&q=70
+service-5: https://images.unsplash.com/photo-1759542878135-bc80368e74ef?auto=format&fit=crop&w=800&q=70
+service-6: https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=70
+project-1: https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?auto=format&fit=crop&w=800&q=70
+project-2: https://images.unsplash.com/photo-1785585508861-ba57d25e633c?auto=format&fit=crop&w=800&q=70
+project-3: https://images.unsplash.com/photo-1769284007337-d5a9dbe7cd3f?auto=format&fit=crop&w=800&q=70
+project-4: https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=800&q=70
+project-5: https://images.unsplash.com/photo-1599707254554-027aeb4deacd?auto=format&fit=crop&w=800&q=70
+project-6: https://images.unsplash.com/photo-1591955506264-3f5a6834570a?auto=format&fit=crop&w=800&q=70
+post-1: https://images.unsplash.com/photo-1773430272653-375174373c4f?auto=format&fit=crop&w=800&q=70
+post-2: https://images.unsplash.com/photo-1694522362256-6c907336af43?auto=format&fit=crop&w=800&q=70
+post-3: https://images.unsplash.com/photo-1567954970774-58d6aa6c50dc?auto=format&fit=crop&w=800&q=70
+gallery-1: https://images.unsplash.com/photo-1579847188804-ecba0e2ea330?auto=format&fit=crop&w=800&q=70
+gallery-2: https://images.unsplash.com/photo-1535732759880-bbd5c7265e3f?auto=format&fit=crop&w=800&q=70
+gallery-3: https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=70
+team-1: https://images.unsplash.com/photo-1632516160994-b4463d4e19d2?auto=format&fit=crop&w=500&q=70&h=500&crop=faces
+team-2: https://images.unsplash.com/photo-1672748341520-6a839e6c05bb?auto=format&fit=crop&w=500&q=70&h=500&crop=faces
+team-3: https://images.unsplash.com/photo-1772442198620-3674b427e59e?auto=format&fit=crop&w=500&q=70&h=500&crop=faces
+team-4: https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=500&q=70&h=500&crop=faces
+user-1: https://images.unsplash.com/photo-1529792083865-d23889753466?auto=format&fit=crop&w=96&q=70&h=96&crop=faces
+user-2: https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&fit=crop&w=96&q=70&h=96&crop=faces
+user-3: https://images.unsplash.com/photo-1672748341520-6a839e6c05bb?auto=format&fit=crop&w=96&q=70&h=96&crop=faces

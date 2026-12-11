@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Constructuro | Constructing Your Vision with Precision</title>
+  <meta name="description"
+    content="Constructuro builds innovative, durable and sustainable structures tailored to your needs.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+  <div class="demo-modal" id="demo-modal" role="dialog" aria-modal="true" aria-labelledby="demo-modal-title">
+    <a class="demo-modal__backdrop" href="#" aria-label="Close demo popup"></a>
+    <div class="demo-modal__panel">
+      <a class="demo-modal__close" href="#" aria-label="Close">&times;</a>
+      <i class="fa-solid fa-circle-info demo-modal__icon" aria-hidden="true"></i>
+      <p class="eyebrow">Constructuro Demo</p>
+      <h2 id="demo-modal-title">ეს ფუნქცია დემო რეჟიმშია</h2>
+      <p>ამ მოქმედებას უკავშირდება demo გვერდი; live backend და მონაცემთა შენახვა არ არის ჩართული.</p>
+      <a class="btn demo-modal__ok" href="#">გასაგებია</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Constructuro</a>
+      <input type="checkbox" id="nav-toggle" aria-controls="main-menu">
+      <label class="burger" for="nav-toggle">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        <span class="sr-only">Menu</span>
+      </label>
+      <ul class="menu" id="main-menu">
+        <li>
+          <a class="active" href="index.html">Home</a>
+        </li>
+        <li>
+          <a href="about.html">About Us</a>
+        </li>
+        <li class="has-sub">
+          <a href="services.html">Services
+            <i class="fa-solid fa-chevron-down"></i></a>
+          <ul class="sub">
+            <li>
+              <a href="service-residential.html">Residential Construction</a>
+            </li>
+            <li>
+              <a href="service-commercial.html">Commercial Construction</a>
+            </li>
+            <li>
+              <a href="service-industrial.html">Industrial Construction</a>
+            </li>
+            <li>
+              <a href="service-renovation.html">Renovation &amp; Remodeling</a>
+            </li>
+            <li>
+              <a href="service-infrastructure.html">Infrastructure Development</a>
+            </li>
+            <li>
+              <a href="service-management.html">Project Management</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="projects.html">Projects</a>
+        </li>
+        <li>
+          <a href="faq.html">FAQ</a>
+        </li>
+        <li>
+          <a href="blog.html">Blog</a>
+        </li>
+        <li>
+          <a class="btn" href="contact.html">Contact</a>
+        </li>
+        <li>
+          <details class="signin-card"><summary class="btn account-button">Sign In</summary><div class="signin-panel"><h2>Sign In</h2>          <form class="signin-form grid" action="#demo-modal" method="get"><label>Email address<input type="email" name="email" autocomplete="email" required></label><label>Password<input type="password" name="password" autocomplete="current-password" minlength="6" required></label><button class="btn" type="submit">Sign In</button><p class="signin-note">Demo form: credentials are not securely verified or stored.</p></form></div></details>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container hero-grid grid">
+        <div class="fade">
+          <p class="eyebrow">
+            Building Excellence
+          </p>
+          <h1>
+            Constructing Your Vision with Precision
+          </h1>
+          <p>
+            At Constructuro, we specialize in creating innovative, durable, and sustainable structures tailored to your
+            needs. Let’s build the future together.
+          </p>
+          <div class="actions">
+            <a class="btn" href="services.html">Services</a>
+            <a class="btn btn--ghost" href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div class="hero-media fade">
+          <img
+            src="https://images.unsplash.com/photo-1622612023350-b15f063eabe6?auto=format&amp;fit=crop&amp;w=700&amp;q=70&amp;h=822&amp;crop=faces"
+            alt="Construction engineer holding building plans">
+          <div class="badge" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <defs>
+                <path id="ring" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0" />
+              </defs>
+              <text>
+                <textPath href="#ring" textLength="268" lengthAdjust="spacing">• TRUSTED EXPERTS • TRUSTED EXPERTS
+                </textPath>
+              </text>
+            </svg>
+            <i class="fa-solid fa-helmet-safety"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="about section">
+      <div class="container about-grid grid">
+        <div class="collage">
+          <div class="stat-card">
+            <div>
+              <b>500+</b>
+              <span>Satisfied Clients</span>
+            </div>
+          </div>
+          <img class="c1"
+            src="https://images.unsplash.com/photo-1772442198624-4fc4d7281e89?auto=format&amp;fit=crop&amp;w=600&amp;q=70&amp;h=704"
+            alt="Engineers reviewing blueprints around a table" loading="lazy">
+          <img class="c2"
+            src="https://images.unsplash.com/photo-1694521787162-5373b598945c?auto=format&amp;fit=crop&amp;w=600&amp;q=70&amp;h=340"
+            alt="Site managers walking through a building" loading="lazy">
+        </div>
+        <div>
+          <p class="eyebrow">
+            Building Excellence
+          </p>
+          <h2>
+            About Constructuro
+          </h2>
+          <p>
+            At Constructuro, we don’t just build structures; we create legacies. With innovative solutions, sustainable
+            practices, and unmatched craftsmanship, we bring your vision to life. From homes and businesses to
+            large-scale industrial facilities, Constructuro is your trusted partner in construction.
+          </p>
+          <a class="btn btn--sm" href="about.html">Read More About Us</a>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="container stats-grid grid">
+          <div class="stat">
+            <i class="fa-solid fa-building"></i>
+            <div>
+              <b>785+</b>
+              <span>Commercial Projects</span>
+            </div>
+          </div>
+          <div class="stat">
+            <i class="fa-solid fa-compass-drafting"></i>
+            <div>
+              <b>20M</b>
+              <span>Completed Projects</span>
+            </div>
+          </div>
+          <div class="stat">
+            <i class="fa-solid fa-rocket"></i>
+            <div>
+              <b>48+</b>
+              <span>Ongoing Projects</span>
+            </div>
+          </div>
+          <div class="stat">
+            <i class="fa-solid fa-helmet-safety"></i>
+            <div>
+              <b>36+</b>
+              <span>Years Experience</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="services section">
+      <div class="container narrow">
+        <p class="eyebrow">
+          Our Services
+        </p>
+        <h2>
+          Professional Care for Every Task
+        </h2>
+        <div class="cards grid">
+          <article class="card">
+            <div class="thumb">
+              <img
+                src="https://images.unsplash.com/photo-1774867633782-03465eea0760?auto=format&amp;fit=crop&amp;w=800&amp;q=70"
+                alt="Residential construction" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>
+                Residential Construction
+              </h3>
+              <p>
+                Crafting personalized homes that combine comfort, style, and functionality to meet your lifestyle needs.
+              </p>
+              <a class="btn btn--sm" href="service-residential.html">View Service Details</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img
+                src="https://images.unsplash.com/photo-1621511075938-f03482369feb?auto=format&amp;fit=crop&amp;w=800&amp;q=70"
+                alt="Commercial construction" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>
+                Commercial Construction
+              </h3>
+              <p>
+                Designing and building modern commercial spaces to boost productivity and drive business success.
+              </p>
+              <a class="btn btn--sm" href="service-commercial.html">View Service Details</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img
+                src="https://images.unsplash.com/photo-1786744026397-32dade526eaa?auto=format&amp;fit=crop&amp;w=800&amp;q=70"
+                alt="Industrial construction" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>
+                Industrial Construction
+              </h3>
+              <p>
+                Creating durable and efficient industrial structures tailored to support large-scale operations.
+              </p>
+              <a class="btn btn--sm" href="service-industrial.html">View Service Details</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img
+                src="https://images.unsplash.com/photo-1772442198620-3674b427e59e?auto=format&amp;fit=crop&amp;w=800&amp;q=70"
+                alt="Renovation and remodeling" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>
+                Renovation &amp; Remodeling
+              </h3>
+              <p>
+                Transforming existing spaces with smart upgrades that add value, comfort, and lasting quality.
+              </p>
+              <a class="btn btn--sm" href="service-renovation.html">View Service Details</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img
+                src="https://images.unsplash.com/photo-1759542878135-bc80368e74ef?auto=format&amp;fit=crop&amp;w=800&amp;q=70"
+                alt="Infrastructure development" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>
+                Infrastructure Development
+              </h3>
+              <p>
+                Building the steel and concrete backbone that keeps cities, roads, and industries moving.
+              </p>
+              <a class="btn btn--sm" href="service-infrastructure.html">View Service Details</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img
+                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&amp;fit=crop&amp;w=800&amp;q=70"
+                alt="Project planning meeting" loading="lazy">
+            </div>
+            <div class="card-body">
+              <h3>
+                Project Management
+              </h3>
+              <p>
+                Planning, budgeting, and supervising every phase so your project finishes on time and on budget.
+              </p>
+              <a class="btn btn--sm" href="service-management.html">View Service Details</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section bg-cream">
+      <div class="container ">
+        <div class="center">
+          <p class="eyebrow">
+            Our Work
+          </p>
+          <h2>
+            Featured Projects
+          </h2>
+        </div>
+        <div class="grid">
+          <article class="p-card" data-cat="com">
+            <img
+              src="https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?auto=format&amp;fit=crop&amp;w=800&amp;q=70"
+              alt="Skyline Business Tower" loading="lazy">
+            <div class="p-info">
+              <small>Commercial</small>
+              <h3>
+                Skyline Business Tower
+              </h3>
+              <a class="btn btn--sm" href="project-skyline-tower.html">View Project</a>
+            </div>
+          </article>
+          <article class="p-card" data-cat="res">
+            <img
+              src="https://images.unsplash.com/photo-1785585508861-ba57d25e633c?auto=format&amp;fit=crop&amp;w=800&amp;q=70"
+              alt="Green Valley Residences" loading="lazy">
+            <div class="p-info">
+              <small>Residential</small>
+              <h3>
+                Green Valley Residences
+              </h3>
+              <a class="btn btn--sm" href="project-green-valley.html">View Project</a>
+            </div>
+          </article>
+          <article class="p-card" data-cat="ind">
+            <img
+              src="https://images.unsplash.com/photo-1769284007337-d5a9dbe7cd3f?auto=format&amp;fit=crop&amp;w=800&amp;q=70"
+              alt="Steelworks Production Plant" loading="lazy">
+            <div class="p-info">
+              <small>Industrial</small>
+              <h3>
+                Steelworks Production Plant
+              </h3>
+              <a class="btn btn--sm" href="project-steelworks-plant.html">View Project</a>
+            </div>
+          </article>
+        </div>
+        <p class="center more">
+          <a class="btn" href="projects.html">View All Projects</a>
+        </p>
+      </div>
+    </section>
+    <section class="section bg-dark">
+      <div class="container ">
+        <div class="center">
+          <p class="eyebrow">
+            Why Constructuro
+          </p>
+          <h2>
+            Built on Trust, Delivered with Care
+          </h2>
+        </div>
+        <div class="grid grid--4">
+          <div class="feature">
+            <i class="fa-solid fa-award"></i>
+            <h3>
+              Certified Experts
+            </h3>
+            <p>
+              Licensed engineers and skilled crews on every site.
+            </p>
+          </div>
+          <div class="feature">
+            <i class="fa-solid fa-clock"></i>
+            <h3>
+              On-Time Delivery
+            </h3>
+            <p>
+              Clear schedules and transparent progress updates.
+            </p>
+          </div>
+          <div class="feature">
+            <i class="fa-solid fa-layer-group"></i>
+            <h3>
+              Quality Materials
+            </h3>
+            <p>
+              Durable, sustainable materials from trusted suppliers.
+            </p>
+          </div>
+          <div class="feature">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>
+              Safety First
+            </h3>
+            <p>
+              Strict standards that protect our people and yours.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section ">
+      <div class="container ">
+        <div class="center">
+          <p class="eyebrow">
+            Testimonials
+          </p>
+          <h2>
+            What Our Clients Say
+          </h2>
+        </div>
+        <div class="grid">
+          <blockquote class="quote">
+            <p class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </p>
+            <p>
+              “Constructuro delivered our office tower two weeks ahead of schedule, with zero safety incidents.”
+            </p>
+            <div class="who">
+              <img
+                src="https://images.unsplash.com/photo-1529792083865-d23889753466?auto=format&amp;fit=crop&amp;w=96&amp;q=70&amp;h=96&amp;crop=faces"
+                alt="" loading="lazy">
+              <div>
+                <b>Steven Collins</b>
+                <small>Operations Director</small>
+              </div>
+            </div>
+          </blockquote>
+          <blockquote class="quote">
+            <p class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </p>
+            <p>
+              “They treated our family home like their own. Every detail was handled with care.”
+            </p>
+            <div class="who">
+              <img
+                src="https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&amp;fit=crop&amp;w=96&amp;q=70&amp;h=96&amp;crop=faces"
+                alt="" loading="lazy">
+              <div>
+                <b>James Miller</b>
+                <small>Homeowner</small>
+              </div>
+            </div>
+          </blockquote>
+          <blockquote class="quote">
+            <p class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </p>
+            <p>
+              “Clear communication, fair pricing and top-quality workmanship from day one.”
+            </p>
+            <div class="who">
+              <img
+                src="https://images.unsplash.com/photo-1672748341520-6a839e6c05bb?auto=format&amp;fit=crop&amp;w=96&amp;q=70&amp;h=96&amp;crop=faces"
+                alt="" loading="lazy">
+              <div>
+                <b>Edward Carter</b>
+                <small>Plant Manager</small>
+              </div>
+            </div>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+    <section class="section bg-cream">
+      <div class="container ">
+        <div class="center">
+          <p class="eyebrow">
+            Latest News
+          </p>
+          <h2>
+            From Our Blog
+          </h2>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="thumb">
+              <img
+                src="https://images.unsplash.com/photo-1773430272653-375174373c4f?auto=format&amp;fit=crop&amp;w=800&amp;q=70"
+                alt="5 Sustainable Materials Changing Modern Construction" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="tag">Sustainability</span>
+              <h3>
+                5 Sustainable Materials Changing Modern Construction
+              </h3>
+              <p>
+                Builders are turning to materials that cut emissions without cutting strength.
+              </p>
+              <a class="btn btn--sm" href="#demo-modal">Read More</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img
+                src="https://images.unsplash.com/photo-1694522362256-6c907336af43?auto=format&amp;fit=crop&amp;w=800&amp;q=70"
+                alt="How to Plan a Renovation Without Blowing Your Budget" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="tag">Renovation</span>
+              <h3>
+                How to Plan a Renovation Without Blowing Your Budget
+              </h3>
+              <p>
+                Start with a clear scope and a contingency of at least ten percent.
+              </p>
+              <a class="btn btn--sm" href="#demo-modal">Read More</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb">
+              <img
+                src="https://images.unsplash.com/photo-1567954970774-58d6aa6c50dc?auto=format&amp;fit=crop&amp;w=800&amp;q=70"
+                alt="Site Safety Basics: What Every Team Should Know" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="tag">Safety</span>
+              <h3>
+                Site Safety Basics: What Every Team Should Know
+              </h3>
+              <p>
+                Safe sites start with preparation: daily briefings, clear signage and equipment that is inspected before
+                every shift.
+              </p>
+              <a class="btn btn--sm" href="#demo-modal">Read More</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="cta">
+      <div class="container">
+        <h2>
+          Ready to Build Something Great?
+        </h2>
+        <a class="btn" href="quote.html">Get a Free Quote</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-grid grid">
+      <div>
+        <a class="logo" href="index.html">Constructuro</a>
+        <p>
+          Innovative, durable, and sustainable structures tailored to your needs.
+        </p>
+      </div>
+      <div>
+        <h4>
+          Company
+        </h4>
+        <ul>
+          <li>
+            <a href="about.html">About Us</a>
+          </li>
+          <li>
+            <a href="projects.html">Projects</a>
+          </li>
+          <li>
+            <a href="faq.html">FAQ</a>
+          </li>
+          <li>
+            <a href="blog.html">Blog</a>
+          </li>
+          <li>
+            <a href="quote.html">Get a Quote</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h4>
+          Contact
+        </h4>
+        <ul>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>თბილისი, ალ. ყაზბეგის გამზ. #34/34ბ
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+995597772919">+995 597772919</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:info@constructuro.com">info@constructuro.com</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h4>
+          Newsletter
+        </h4>
+        <form class="news" action="#demo-modal" method="get">
+          <input type="email" name="email" placeholder="Your email" aria-label="Email address" required>
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="copy">
+      © 2026 Constructuro. All rights reserved. Photos from
+      <a href="https://unsplash.com">Unsplash</a>.
+    </p>
+  </footer>
+</body>
+
+</html>

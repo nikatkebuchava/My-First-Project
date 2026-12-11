@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us | Constructuro</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+  <div class="demo-modal" id="demo-modal" role="dialog" aria-modal="true" aria-labelledby="demo-modal-title">
+    <a class="demo-modal__backdrop" href="#" aria-label="Close demo popup"></a>
+    <div class="demo-modal__panel">
+      <a class="demo-modal__close" href="#" aria-label="Close">&times;</a>
+      <i class="fa-solid fa-circle-info demo-modal__icon" aria-hidden="true"></i>
+      <p class="eyebrow">Constructuro Demo</p>
+      <h2 id="demo-modal-title">ეს ფუნქცია დემო რეჟიმშია</h2>
+      <p>ამ მოქმედებას უკავშირდება demo გვერდი; live backend და მონაცემთა შენახვა არ არის ჩართული.</p>
+      <a class="btn demo-modal__ok" href="#">გასაგებია</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Constructuro</a>
+      <input type="checkbox" id="nav-toggle" aria-controls="main-menu">
+      <label class="burger" for="nav-toggle">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        <span class="sr-only">Menu</span>
+      </label>
+      <ul class="menu" id="main-menu">
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+        <li>
+          <a class="active" href="about.html">About Us</a>
+        </li>
+        <li class="has-sub">
+          <a href="services.html">Services
+            <i class="fa-solid fa-chevron-down"></i></a>
+          <ul class="sub">
+            <li>
+              <a href="service-residential.html">Residential Construction</a>
+            </li>
+            <li>
+              <a href="service-commercial.html">Commercial Construction</a>
+            </li>
+            <li>
+              <a href="service-industrial.html">Industrial Construction</a>
+            </li>
+            <li>
+              <a href="service-renovation.html">Renovation &amp; Remodeling</a>
+            </li>
+            <li>
+              <a href="service-infrastructure.html">Infrastructure Development</a>
+            </li>
+            <li>
+              <a href="service-management.html">Project Management</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <a href="projects.html">Projects</a>
+        </li>
+        <li>
+          <a href="faq.html">FAQ</a>
+        </li>
+        <li>
+          <a href="blog.html">Blog</a>
+        </li>
+        <li>
+          <a class="btn" href="contact.html">Contact</a>
+        </li>
+        <li>
+          <details class="signin-card"><summary class="btn account-button">Sign In</summary><div class="signin-panel"><h2>Sign In</h2>          <form class="signin-form grid" action="#demo-modal" method="get"><label>Email address<input type="email" name="email" autocomplete="email" required></label><label>Password<input type="password" name="password" autocomplete="current-password" minlength="6" required></label><button class="btn" type="submit">Sign In</button><p class="signin-note">Demo form: credentials are not securely verified or stored.</p></form></div></details>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>
+          About Us
+        </h1>
+        <ul class="crumbs">
+          <li>
+            <a href="index.html">Home</a>
+          </li>
+          <li>
+            About Us
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="about section">
+      <div class="container about-grid grid">
+        <div class="collage">
+          <div class="stat-card">
+            <div>
+              <b>500+</b>
+              <span>Satisfied Clients</span>
+            </div>
+          </div>
+          <img class="c1"
+            src="https://images.unsplash.com/photo-1772442198624-4fc4d7281e89?auto=format&amp;fit=crop&amp;w=600&amp;q=70&amp;h=704"
+            alt="Engineers reviewing blueprints" loading="lazy">
+          <img class="c2"
+            src="https://images.unsplash.com/photo-1694521787162-5373b598945c?auto=format&amp;fit=crop&amp;w=600&amp;q=70&amp;h=340"
+            alt="Site managers on a walk-through" loading="lazy">
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">
+            Who We Are
+          </p>
+          <h2>
+            Building Legacies Since 1990
+          </h2>
+          <p>
+            Constructuro began as a small family crew and has grown into a full-service construction company. We combine
+            engineering expertise, honest communication and careful craftsmanship on every site.
+          </p>
+          <ul class="ticks">
+            <li>
+              Licensed, bonded and insured
+            </li>
+            <li>
+              A dedicated project manager for every client
+            </li>
+            <li>
+              10-year structural warranty
+            </li>
+            <li>
+              Sustainable building practices
+            </li>
+          </ul>
+          <a class="btn" href="contact.html">Talk to Our Team</a>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="container stats-grid grid">
+          <div class="stat">
+            <i class="fa-solid fa-building"></i>
+            <div>
+              <b>785+</b>
+              <span>Commercial Projects</span>
+            </div>
+          </div>
+          <div class="stat">
+            <i class="fa-solid fa-compass-drafting"></i>
+            <div>
+              <b>20M</b>
+              <span>Completed Projects</span>
+            </div>
+          </div>
+          <div class="stat">
+            <i class="fa-solid fa-rocket"></i>
+            <div>
+              <b>48+</b>
+              <span>Ongoing Projects</span>
+            </div>
+          </div>
+          <div class="stat">
+            <i class="fa-solid fa-helmet-safety"></i>
+            <div>
+              <b>36+</b>
+              <span>Years Experience</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section purpose-section">
+      <div class="container">
+        <div class="center">
+          <p class="eyebrow">
+            Our Purpose
+          </p>
+          <h2>
+            What Drives Us
+          </h2>
+        </div>
+        <div class="grid">
+          <div class="feature">
+            <i class="fa-solid fa-bullseye"></i>
+            <h3>
+              Our Mission
+            </h3>
+            <p>
+              Deliver safe, durable and sustainable buildings that exceed expectations.
+            </p>
+          </div>
+          <div class="feature">
+            <i class="fa-solid fa-eye"></i>
+            <h3>
+              Our Vision
+            </h3>
+            <p>
+              To be the most trusted construction partner in every community we serve.
+            </p>
+          </div>
+          <div class="feature">
+            <i class="fa-solid fa-handshake"></i>
+            <h3>
+              Our Values
+            </h3>
+            <p>
+              Integrity, safety, craftsmanship and transparency in everything we do.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section bg-cream team-section">
+      <div class="container">
+        <div class="center">
+          <p class="eyebrow">
+            Meet the Team
+          </p>
+          <h2>
+            The People Behind Every Build
+          </h2>
+        </div>
+        <div class="grid grid--4">
+          <div class="person">
+            <img
+              src="https://images.unsplash.com/photo-1632516160994-b4463d4e19d2?auto=format&amp;fit=crop&amp;w=500&amp;q=70&amp;h=500&amp;crop=faces"
+              alt="Michael Anderson" loading="lazy">
+            <h3>
+              Michael Anderson
+            </h3>
+            <p>
+              Founder &amp; CEO
+            </p>
+          </div>
+          <div class="person">
+            <img
+              src="https://images.unsplash.com/photo-1672748341520-6a839e6c05bb?auto=format&amp;fit=crop&amp;w=500&amp;q=70&amp;h=500&amp;crop=faces"
+              alt="Robert Hayes" loading="lazy">
+            <h3>
+              Robert Hayes
+            </h3>
+            <p>
+              Chief Architect
+            </p>
+          </div>
+          <div class="person">
+            <img
+              src="https://images.unsplash.com/photo-1772442198620-3674b427e59e?auto=format&amp;fit=crop&amp;w=500&amp;q=70&amp;h=500&amp;crop=faces"
+              alt="Daniel Brooks" loading="lazy">
+            <h3>
+              Daniel Brooks
+            </h3>
+            <p>
+              Head of Safety
+            </p>
+          </div>
+          <div class="person">
+            <img
+              src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&amp;fit=crop&amp;w=500&amp;q=70&amp;h=500&amp;crop=faces"
+              alt="Thomas Bennett" loading="lazy">
+            <h3>
+              Thomas Bennett
+            </h3>
+            <p>
+              Project Director
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section journey-section">
+      <div class="container">
+        <div class="center">
+          <p class="eyebrow">
+            Our Journey
+          </p>
+          <h2>
+            Milestones
+          </h2>
+        </div>
+        <ul class="timeline">
+          <li>
+            <b>1990</b>Founded as a family construction firm.
+          </li>
+          <li>
+            <b>2000</b>Completed our first commercial high-rise.
+          </li>
+          <li>
+            <b>2010</b>Launched the industrial construction division.
+          </li>
+          <li>
+            <b>2018</b>Reached 500 completed projects.
+          </li>
+          <li>
+            <b>2026</b>Adopted sustainable building standards company-wide.
+          </li>
+        </ul>
+      </div>
+    </section>
+    <section class="cta">
+      <div class="container">
+        <h2>
+          Ready to Build Something Great?
+        </h2>
+        <a class="btn" href="quote.html">Get a Free Quote</a>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-grid grid">
+      <div>
+        <a class="logo" href="index.html">Constructuro</a>
+        <p>
+          Innovative, durable, and sustainable structures tailored to your needs.
+        </p>
+      </div>
+      <div>
+        <h4>
+          Company
+        </h4>
+        <ul>
+          <li>
+            <a href="about.html">About Us</a>
+          </li>
+          <li>
+            <a href="projects.html">Projects</a>
+          </li>
+          <li>
+            <a href="faq.html">FAQ</a>
+          </li>
+          <li>
+            <a href="blog.html">Blog</a>
+          </li>
+          <li>
+            <a href="quote.html">Get a Quote</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h4>
+          Contact
+        </h4>
+        <ul>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>თბილისი, ალ. ყაზბეგის გამზ. #34/34ბ
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+995597772919">+995 597772919</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:info@constructuro.com">info@constructuro.com</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h4>
+          Newsletter
+        </h4>
+        <form class="news" action="#demo-modal" method="get">
+          <input type="email" name="email" placeholder="Your email" aria-label="Email address" required>
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="copy">
+      © 2026 Constructuro. All rights reserved. Photos from
+      <a href="https://unsplash.com">Unsplash</a>.
+    </p>
+  </footer>
+</body>
+
+</html>

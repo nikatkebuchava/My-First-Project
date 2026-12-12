@@ -15,10 +15,3 @@
 
 ---
 
-## For Developers (Optional Local Setup)
-
-This repository contains the source code for the Constructuro site. If you are a client or reviewer, you only need the **[live link](https://1st-project-nika.netlify.app/)** above. If you are a developer inspecting or modifying the code locally:
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/nikatkebuchava/My-First-Project.git

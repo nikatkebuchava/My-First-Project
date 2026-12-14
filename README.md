@@ -1,12 +1,12 @@
 # Constructuro 
 
-> **Looking to view the website?** No local setup or installation is required—visit the live site directly in your browser:
+> visit the live site directly in your browser:
 >
 > ### 🌐 [Open Live Website → https://constructuro-nika.vercel.app/](https://constructuro-nika.vercel.app/)
 
 ---
 
-## About This Project
+## About 
 
 **Constructuro** is a web presentation for a Construction company called **Constructuro**
 
